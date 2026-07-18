@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      // Prevent environment/sandbox wrapper scripts from throwing read-only errors on window.fetch
+      (function() {
+        try {
+          var _fetch = window.fetch;
+          Object.defineProperty(window, 'fetch', {
+            get: function() { return _fetch; },
+            set: function(v) { _fetch = v; },
+            configurable: true,
+            enumerable: true
+          });
+        } catch (e) {
+          try {
+            var proto = Object.getPrototypeOf(window) || Window.prototype;
+            if (proto) {
+              var descriptor = Object.getOwnPropertyDescriptor(proto, 'fetch');
+              if (descriptor && descriptor.configurable) {
+                Object.defineProperty(proto, 'fetch', {
+                  get: function() { return _fetch; },
+                  set: function(v) { _fetch = v; },
+                  configurable: true,
+                  enumerable: true
+                });
+              }
+            }
+          } catch (e2) {
+            console.warn("Failed to patch fetch on prototype:", e2);
+          }
+        }
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+    
+    <!-- Premium SEO Meta Tags -->
+    <title>ENDT | Official Digital Business Card</title>
+    <meta name="description" content="ENDT is a modern clothing brand built on precision, excellence, and premium luxury. Scan to connect with our official concierge." />
+    <meta name="keywords" content="ENDT, ENDT brand, luxury fashion, clothing, digital business card, official store" />
+    <meta name="author" content="ENDT" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="business.business" />
+    <meta property="og:title" content="ENDT | Official Digital Business Card" />
+    <meta property="og:description" content="ENDT is a modern clothing brand built on precision, excellence, and premium luxury." />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=1200&q=80" />
+    <meta property="og:url" content="https://endt.wed2c.com" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:title" content="ENDT | Official Digital Business Card" />
+    <meta property="twitter:description" content="Connect with ENDT concierge, explore collections, and access official boutiques instantly." />
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=1200&q=80" />
+
+    <!-- Apple Web App / PWA Support -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="ENDT" />
+    <link rel="apple-touch-icon" href="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=192&q=80" />
+
+    <!-- Preconnect for fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Dynamic Favicon using dynamic SVG -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23000000' /%3E%3Cpath d='M 55.4 11.3 A 39 39 0 1 1 44.6 11.3' stroke='%23FFFFFF' stroke-width='8' fill='none' /%3E%3Crect x='47.75' y='7.2' width='4.5' height='8' fill='%23FFFFFF' /%3E%3Cpath d='M 24.08 48 A 26 26 0 0 1 75.92 48' stroke='%23FFFFFF' stroke-width='8' fill='none' /%3E%3Crect x='20.08' y='44' width='59.84' height='8' fill='%23FFFFFF' /%3E%3Cpolygon points='20.08,52 28.08,52 28.08,75.45 20.08,65.75' fill='%23FFFFFF' /%3E%3Cpolygon points='71.92,52 79.92,52 79.92,65.75 71.92,75.45' fill='%23FFFFFF' /%3E%3Crect x='46' y='52' width='8' height='30.75' fill='%23FFFFFF' /%3E%3C/svg%3E" />
+  </head>
+  <body class="bg-[#050505] text-[#FBFBFB] antialiased selection:bg-[#D4AF37] selection:text-[#050505]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

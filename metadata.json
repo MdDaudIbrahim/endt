@@ -1,0 +1,6 @@
+{
+  "name": "Digital Business Card",
+  "description": "Premium single-page digital business card for luxury fashion and clothing brands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
