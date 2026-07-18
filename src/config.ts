@@ -1,8 +1,7 @@
-// Static image paths pointing to our generated premium lookbook graphics
-const endtSamuraiTee = "/src/assets/images/endt_samurai_tee_1784363677955.jpg";
-const endtDragonTee = "/src/assets/images/endt_dragon_tee_1784363695119.jpg";
-const endtWarriorTee = "/src/assets/images/endt_warrior_tee_1784363714863.jpg";
-const luxuryStoreInterior = "/src/assets/images/luxury_store_interior_1784361673013.jpg";
+import endtSamuraiTee from "./assets/images/endt_samurai_tee_1784363677955.jpg";
+import endtDragonTee from "./assets/images/endt_dragon_tee_1784363695119.jpg";
+import endtWarriorTee from "./assets/images/endt_warrior_tee_1784363714863.jpg";
+import luxuryStoreInterior from "./assets/images/luxury_store_interior_1784361673013.jpg";
 
 export interface BusinessConfig {
   brandName: string;
